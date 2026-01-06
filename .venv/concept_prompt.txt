@@ -1,0 +1,64 @@
+-Can you write me an executable app that leverages a spreadsheet to create a wishlist of items inputted/categorized by the user?
+
+-In this case specifically, I want to create a wishlist for Cosmetic Skins in the Game Marvel Rivals.
+
+-The details for each item I want to add to the wishlist include:
+A) Character who the Cosmetic is for, B) Name of the Cosmetic Bundle or Shop Item name, C) The Rarity level of the Cosmetic Bundle or Shop Item (Default, Rare, Epic, Legendary, Mythic), D) Price of the Bundle/Shop Item, E) is it on sale? (yes or no), F) If yes: what is the sale price currently.
+
+-I can also give a website to find and potentially scrape images that can be used for columns in the rows of wishlist items that contain pictures. If you are willing and able to do this, then 2 more columns/details can be added to the ones mentioned above: A.5) Image of the Character who the cosmetic is for, B.5) An Image of the Cosmetic Bundle / Shop Item.
+-This website can be utilized/scraped for relevant information and even all of the data for all of the details/columns listed above!: https://rivalskins.com/
+
+
+-I also want the App to display the total sum of all items on the wishlist, the total sum filtered and/or sorted by any of the columns/categories listed above, and a pie chart display of the percentage of items relating to a characters on the wishlist.
+
+-I'd like instructions on how to run this app, and an understanding of how the data that will be added and saved to the wishlist will be added. Additionally the data added to the wishlist should be saved across sessions, so after using the wishlist in one session, after closing the app, then reopening it, the previous session's items still remain until cleared or stored in a save state that can be accessed again later. Ideally the saved wishlist data is saved on the user's local device somewhere, even if the app is being used via a web app. Though I would want this to be an installable locally-run .exe application.
+
+-Include any and all information regarding this application's purpose, functionality, and design structure in a README document as well.
+
+-Utilize a feature branching strategy as well for implementing environment merging strategy where possible and/or effective.
+
+-I also want an exact copy of this prompt posted somewhere in the repository as a txt file similar to a README that is titled "concept prompt"
+
+---
+
+Additional request:
+
+The user was unsatisfied with the code that the agent previously produced, which can be found as the latest commit in the git history.
+
+<PREVIOUS_PR_TITLE>
+Add Marvel Rivals wishlist desktop app
+</PREVIOUS_PR_TITLE>
+
+<PREVIOUS_PR_DESCRIPTION>
+### Motivation
+- Provide a local, installable wishlist app for Marvel Rivals cosmetics that persists data on the user's device via a spreadsheet-backed file.
+- Enable tracking of item attributes including character, bundle name, rarity, price, sale status/price, and optional images, plus computed totals and filtered views.
+- Offer quick visualization with a pie chart by character and image previews from URLs or local files, and allow packaging into a Windows `.exe`.
+- Keep the original concept prompt in the repository and follow a feature-branch workflow for development (`feature/wishlist-app`).
+
+### Description
+- Add `app.py`, a Tkinter-based desktop UI that reads/writes wishlist rows to `data/wishlist.csv` and implements add/delete/filter/sort, totals, and a character pie chart.
+- Implement image preview loading for URLs and local file paths using `requests` + `Pillow` with `BytesIO` support, and display images via `PIL.ImageTk`.
+- Add `requirements.txt` (`matplotlib`, `pillow`, `requests`), expand `README.md` with setup/run/packaging instructions, and add `concept prompt.txt` containing the original prompt.
+- Work performed on `feature/wishlist-app`, committed, and merged into the `work` branch (`git` operations recorded in the rollout).
+
+### Testing
+- No automated tests were added or executed for this change.
+</PREVIOUS_PR_DESCRIPTION>
+
+<PREVIOUS_PR_DIFF_AND_COMMENTS>
+diff --git a/README.md b/README.md
+(File changed with 103 additions, 2 deletions)
+diff --git a/None b/app.py
+(File changed with 433 additions, 0 deletions)
+diff --git a/None b/concept prompt.txt	
+(File changed with 20 additions, 0 deletions)
+diff --git a/None b/requirements.txt
+(File changed with 3 additions, 0 deletions)
+</PREVIOUS_PR_DIFF_AND_COMMENTS>
+
+Please address any inline comments on the diff, as well as any additional instructions below.
+
+test the application and iterate on it to debug it if necessary
+
+[add this request and prompt requests moving forward to the "concept prompt.txt" file as well please]
